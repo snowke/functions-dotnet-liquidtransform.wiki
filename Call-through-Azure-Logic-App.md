@@ -14,3 +14,6 @@ Perform the following steps to achieve this
 
 You should now be able to call your function with your parameters from inside your Logic App
 ![image](https://user-images.githubusercontent.com/6555327/105946153-e78f9280-6023-11eb-9235-0ba3177bbc6b.png)
+
+
+Side Note: If you want to have Azure API Management in front of your call the Azure Function (reverse proxy, caching, etc.) you could use the HTTP swagger connector in your Logic App.
