@@ -11,3 +11,6 @@ Perform the following steps to achieve this
 1. Navigate to your Function App inside of the Azure Portal
 1. On the left-hand side menu select "API Definition"
 1. In the API definition field location past in your URL.  At the time of writing this, **it must be Swagger 2.0 metadata and the URL must be publically accessible.**
+
+You should now be able to call your function with your parameters from inside your Logic App
+![image](https://user-images.githubusercontent.com/6555327/105946153-e78f9280-6023-11eb-9235-0ba3177bbc6b.png)
